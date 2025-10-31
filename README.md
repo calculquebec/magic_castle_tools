@@ -16,7 +16,7 @@ each user.
 
 ```
 $ pusersh whoami  # To test if LDAP and related services work properly
-$ pusersh "mkdir /home/$USER/some_directory"
+$ pusersh 'mkdir /home/$USER/some_directory'
 
 # Make sure /project/def-sponsor00/some_file is readable by the group
 $ pusersh 'cp /project/def-sponsor00/some_file /home/$USER/'

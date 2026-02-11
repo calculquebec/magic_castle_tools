@@ -20,4 +20,7 @@ $ pusersh 'mkdir /home/$USER/some_directory'
 
 # Make sure /project/def-sponsor00/some_file is readable by the group
 $ pusersh 'cp /project/def-sponsor00/some_file /home/$USER/'
+
+# Recursive copy of some readable workshop material in home directory
+$ pusersh 'cp -r /project/def-sponsor00/material ./'
 ```
